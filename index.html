@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cordada SQL: une tablas con JOIN sin perder filas</title>
+<meta name="description" content="Recurso interactivo H5P para la asignatura Base de Datos. Recorre la ruta al Chimborazo y aprende a elegir entre INNER, LEFT, RIGHT y FULL JOIN sin perder filas.">
+<meta name="author" content="José Gabriel Sancho Saritama">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Cordada SQL: une tablas con JOIN sin perder filas">
+<meta property="og:description" content="Recurso interactivo H5P para la asignatura Base de Datos. Seis etapas, un video con preguntas y una evaluación final.">
+<meta property="og:image" content="https://ghabugueador.github.io/cordada-sql/og.jpg">
+<meta property="og:url" content="https://ghabugueador.github.io/cordada-sql/">
+<meta property="og:locale" content="es_EC">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<style>
+html{background:#0F1E2D;color:#D9E8EE;font:16px/1.5 system-ui,sans-serif}
+body{margin:0;min-height:100vh;display:flex;align-items:flex-start;justify-content:center;padding:clamp(0px,1.4vh,16px) 0}
+main{width:min(100%,1180px,max(720px,calc((100vh - 146px) * 16 / 9 + 34px)))}
+@media (max-width:760px),(max-height:480px){body{padding:0}main{width:100%}}
+#recurso iframe{display:block}
+.espera{margin:0;padding:28vh 24px;text-align:center}
+</style>
+</head>
+<body>
+<main>
+<div id="recurso"><p class="espera">Cargando el recurso…</p></div>
+<noscript><p class="espera">Este recurso interactivo necesita JavaScript. Actívalo en tu navegador y recarga la página.</p></noscript>
+</main>
+<script src="player/main.bundle.js" charset="UTF-8"></script>
+<script>
+(function () {
+  var url = 'https://ghabugueador.github.io/cordada-sql/';
+  var caja = document.getElementById('recurso');
+  caja.innerHTML = '';
+  new H5PStandalone.H5P(caja, {
+    id: 'cordada-sql',
+    h5pJsonPath: './recurso',
+    frameJs: './player/frame.bundle.js',
+    frameCss: './player/styles/h5p.css',
+    customCss: './tema.css',
+    frame: true, icon: true, export: true, copyright: false, embed: true, fullScreen: false,
+    downloadUrl: './cordada-sql.h5p',
+    embedCode: '<iframe src="' + url + '" width=":w" height=":h" title="Cordada SQL" frameborder="0" allowfullscreen style="width:100%"></iframe>',
+    xAPIObjectIRI: url
+  }).then(function () { window.ready = 1; }).catch(function (e) {
+    caja.innerHTML = '<p class="espera">El recurso no pudo cargarse. Recarga la página o prueba con otro navegador.</p>';
+    console.error(e);
+  });
+})();
+</script>
+</body>
+</html>

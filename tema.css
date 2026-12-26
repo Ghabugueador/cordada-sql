@@ -1,0 +1,102 @@
+/* Cordada SQL: identidad visual del recurso en su versión publicada.
+   El archivo .h5p funciona sin esta hoja; aquí solo cambian tipografía, color y espacios. */
+@font-face{font-family:"National Park";font-weight:600;font-display:swap;src:url(fuentes/national-park-latin-600-normal.woff2) format("woff2")}
+@font-face{font-family:"National Park";font-weight:700;font-display:swap;src:url(fuentes/national-park-latin-700-normal.woff2) format("woff2")}
+@font-face{font-family:"National Park";font-weight:800;font-display:swap;src:url(fuentes/national-park-latin-800-normal.woff2) format("woff2")}
+@font-face{font-family:"Atkinson Hyperlegible Next";font-weight:400;font-display:swap;src:url(fuentes/atkinson-hyperlegible-next-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:"Atkinson Hyperlegible Next";font-weight:600;font-display:swap;src:url(fuentes/atkinson-hyperlegible-next-latin-600-normal.woff2) format("woff2")}
+@font-face{font-family:"Atkinson Hyperlegible Next";font-weight:700;font-display:swap;src:url(fuentes/atkinson-hyperlegible-next-latin-700-normal.woff2) format("woff2")}
+@font-face{font-family:"Atkinson Hyperlegible Mono";font-weight:500;font-display:swap;src:url(fuentes/atkinson-hyperlegible-mono-latin-500-normal.woff2) format("woff2")}
+@font-face{font-family:"Atkinson Hyperlegible Mono";font-weight:700;font-display:swap;src:url(fuentes/atkinson-hyperlegible-mono-latin-700-normal.woff2) format("woff2")}
+:root{
+  --noche:#16283A;--cuerda:#EF6A24;--cuerda-osc:#B9430B;--laguna:#0F5553;--glaciar:#EDF3F5;--niebla:#D5E2E8;
+  --titulos:"National Park","Trebuchet MS",sans-serif;--mono:"Atkinson Hyperlegible Mono",Consolas,monospace;
+  --h5p-theme-font-name:"Atkinson Hyperlegible Next","Segoe UI",sans-serif;
+  --h5p-theme-main-cta-base:#16283A;--h5p-theme-main-cta-light:#2C4C64;--h5p-theme-main-cta-dark:#0F1E2D;
+  --h5p-theme-contrast-cta:#FFFFFF;--h5p-theme-contrast-cta-white:#16283A;--h5p-theme-contrast-cta-light:rgba(22,40,58,.09);
+  --h5p-theme-secondary-cta-base:#DFE9ED;--h5p-theme-secondary-cta-light:#EDF3F5;--h5p-theme-secondary-cta-dark:#C6D6DD;
+  --h5p-theme-secondary-contrast-cta:#16283A;--h5p-theme-secondary-contrast-cta-hover:#16283A;
+  --h5p-theme-alternative-base:#EDF3F5;--h5p-theme-alternative-light:#F5F9FA;--h5p-theme-alternative-dark:#D5E2E8;--h5p-theme-alternative-darker:#BCCFD8;
+  --h5p-theme-background:#F7FAFB;--h5p-theme-text-primary:#16283A;--h5p-theme-text-secondary:#2F4354;--h5p-theme-text-third:#566A79;
+  --h5p-theme-stroke-1:#C6D6DD;--h5p-theme-stroke-2:#DCE7EB;--h5p-theme-stroke-3:#E3E9EC;--h5p-theme-focus:#D9541A;
+}
+.h5p-content,.h5p-content button,.h5p-content input{font-family:var(--h5p-theme-font-name)}
+.h5p-content h2,.h5p-content h3,.toolbar-headline,.h5p-game-map-overlay-dialog-headline-text{font-family:var(--titulos)}
+/* ---- portada ---- */
+.h5p-content.h5p-frame{border-color:var(--noche)}
+.media-screen{padding:0;min-height:calc((100vw - 34px)*9/16 + 88px);background:#fff}
+.media-screen.start{background:var(--noche);justify-content:flex-end;align-items:stretch;overflow:hidden}
+.media-screen.start .media-screen-medium{position:absolute;inset:0;height:auto;margin:0;width:auto}
+.media-screen.start .media-screen-medium.h5p-image>img{inset:0;left:0;top:0;transform:none;width:100%!important;height:100%!important;min-width:0;max-width:none;max-height:none;object-fit:cover;object-position:38% 30%;box-shadow:none}
+.media-screen.start .media-screen-medium::after{content:"";position:absolute;inset:0;background:linear-gradient(270deg,rgba(15,30,45,.96) 0,rgba(15,30,45,.86) 38%,rgba(15,30,45,0) 66%)}
+.media-screen .media-screen-bar{display:none}
+.media-screen.start .media-screen-introduction{position:relative;z-index:1;margin:0 4.5% 0 54%;color:#DCE8ED}
+.media-screen.start .media-screen-introduction h2{margin:0;color:#fff;font-weight:800;font-size:clamp(34px,6.4vw,74px);line-height:1;letter-spacing:-.01em}
+.media-screen.start .media-screen-introduction :is(h2,p){text-align:left!important}
+.media-screen.start .media-screen-introduction p{margin:0 0 14px;font-size:clamp(15px,1.55vw,18px);line-height:1.5}
+.media-screen.start .media-screen-introduction h2+p{margin:10px 0 22px;color:#fff;font-size:clamp(17px,2vw,24px);line-height:1.3}
+.media-screen.start .media-screen-introduction h2+p strong{font-weight:600}
+.media-screen.start .media-screen-introduction p:last-child{color:#A9C3CF;font-size:clamp(13.5px,1.3vw,15.5px)}
+.media-screen.start .media-screen-buttons-wrapper{position:relative;z-index:1;justify-content:flex-start;width:auto;margin:10px 4.5% clamp(26px,5vw,56px) 54%}
+.media-screen.start .h5p-theme-start{background:var(--cuerda);color:var(--noche);font-weight:700;font-size:18px;padding:14px 34px}
+.media-screen.start .h5p-theme-start:hover,.media-screen.start .h5p-theme-start:focus{background:#FF8A4A;color:var(--noche)}
+.media-screen.start .h5p-theme-start:focus-visible{outline:3px solid #fff;outline-offset:3px}
+@media (max-width:700px){
+  .media-screen.start{min-height:560px}
+  .media-screen.start .media-screen-medium::after{background:linear-gradient(0deg,rgba(15,30,45,.97) 0,rgba(15,30,45,.92) 52%,rgba(15,30,45,.1) 88%)}
+  .media-screen.start .media-screen-introduction{margin:0 20px}
+  .media-screen.start .media-screen-buttons-wrapper{margin:8px 20px 28px}
+  .media-screen.start .media-screen-medium.h5p-image>img{object-position:44% 0;height:62%!important}
+}
+/* ---- pantalla final ---- */
+.media-screen.end{justify-content:flex-start;padding-bottom:28px}
+.media-screen.end .media-screen-medium{height:clamp(170px,34vw,360px);margin:0 0 20px}
+.media-screen.end .media-screen-medium.h5p-image>img{inset:0;left:0;top:0;transform:none;width:100%!important;height:100%!important;min-width:0;max-width:none;max-height:none;object-fit:cover;object-position:50% 12%;box-shadow:none}
+.media-screen.end .media-screen-introduction h2{margin:0 0 6px;font-weight:800;font-size:clamp(28px,4vw,42px);line-height:1.1}
+.media-screen.end .media-screen-introduction,.media-screen.end .media-screen-content{width:min(86%,680px);font-size:17px}
+.media-screen.end .h5p-question-feedback{height:auto!important;margin-bottom:6px}
+/* ---- barra y etapas ---- */
+.toolbar-headline{font-weight:800;font-size:22px}
+.h5p-game-map-stage:hover .h5p-game-map-stage-content,.h5p-game-map-stage:focus .h5p-game-map-stage-content{box-shadow:0 0 0 4px var(--cuerda)}
+.h5p-game-map-overlay-dialog-headline-text{color:var(--cuerda-osc);font-weight:700;font-size:19px}
+.h5p-game-map-exercise-instance-wrapper .h5p-advanced-text h2{margin:0 0 .5em;font-weight:800;font-size:clamp(26px,3vw,34px);line-height:1.1}
+.h5p-content :is(.h5p-advanced-text,.h5p-question-introduction) h3{margin:1.1em 0 .45em;font-family:var(--titulos);font-weight:700;font-size:23px;line-height:1.2}
+.h5p-content .h5p-advanced-text :is(p,li){max-width:74ch;font-size:17px;line-height:1.55}
+.h5p-content .h5p-advanced-text :is(ol,ul){margin:.6em 0 1em;padding-left:1.7em}
+.h5p-content .h5p-advanced-text li{margin:.35em 0;padding-left:.2em}
+.h5p-content .h5p-advanced-text ul{list-style:disc}
+.h5p-content .h5p-question-introduction,.h5p-content .h5p-question-introduction p{line-height:1.4}
+/* ---- código ---- */
+.h5p-content code{padding:.08em .32em;border-radius:4px;background:#E3EDF1;color:var(--laguna);font-family:var(--mono);font-weight:500;font-size:.94em}
+.h5p-content pre{margin:14px 0;padding:16px 20px;border:0;border-radius:8px;background:var(--noche);color:#EAF2F5;font-family:var(--mono);font-size:16px;line-height:1.55;overflow-x:auto;white-space:pre}
+.h5p-content pre code{display:block;padding:0;border:0;box-shadow:none;background:none;color:inherit;font-size:1em;font-weight:500}
+.h5p-content .h5p-drag-text .h5p-drag-droppable-words{padding:10px 18px;font-family:var(--mono);font-weight:500;line-height:2.75}
+.h5p-content .h5p-blanks .h5p-question-content p{margin:0 0 .9em;line-height:2.1}
+.h5p-content .h5p-drag-text .h5p-drag-draggables-container [role=button],.h5p-content .h5p-drag-text .ui-draggable{font-family:var(--mono)}
+.h5p-content .h5p-blanks .h5p-text-input{font-family:var(--mono);font-weight:700}
+.h5p-content .h5p-blanks .h5p-question-content code{background:none;padding:0}
+/* ---- tarjetas y tablas de imagen ---- */
+.h5p-content .h5p-image>img,.h5p-content .h5p-image-hotspots-background{border-radius:8px}
+.h5p-content .h5p-course-presentation .h5p-image>img{border-radius:0}
+@media (prefers-reduced-motion:reduce){.h5p-content *{animation-duration:.01ms!important;transition-duration:.01ms!important}}
+/* ---- controles de video y comparador ---- */
+.h5p-content .h5p-interactive-video .h5p-controls-left .h5p-control:first-child{background-color:var(--cuerda-osc)}
+.h5p-content .h5p-interactive-video .h5p-slider .ui-slider-range,.h5p-content .h5p-interactive-video .h5p-slider .ui-slider-handle{background:var(--cuerda)}
+.h5p-content .h5p-interactive-video .h5p-splash{border-radius:14px;background:rgba(15,30,45,.82);width:20%}
+.h5p-content .h5p-agamotto .h5p-agamotto-slider-container .h5p-agamotto-slider-thumb{width:20px;height:20px;bottom:6px;border-color:#fff;background:var(--cuerda)}
+.h5p-content .h5p-agamotto .h5p-agamotto-slider-container .h5p-agamotto-tick-label{font-size:14px;font-weight:700}
+.h5p-content .h5p-agamotto .h5p-agamotto-descriptions-container{font-size:17px;margin-top:8px}
+/* ---- mensajes y resultados ---- */
+.h5p-content .h5p-question-feedback .h5p-question-feedback-content-text{color:var(--laguna);font-weight:700;line-height:1.4}
+.h5p-content .questionset-results :is(.h5p-theme-results-list-container,.h5p-theme-results-list){max-height:none}
+/* ---- telefono ---- */
+@media (max-width:560px){
+  .media-screen.start .media-screen-buttons-wrapper{flex-wrap:wrap}
+  .media-screen.start .media-screen-buttons-wrapper::after{content:"En el teléfono, gira la pantalla para ver mejor el mapa y las tablas.";flex-basis:100%;margin-top:14px;color:#DCE8ED;font-size:14px;line-height:1.45}
+  .h5p-content .h5p-drag-text .h5p-drag-droppable-words{padding:8px 6px;font-size:13.5px}
+  .h5p-content .h5p-blanks .h5p-question-content code{font-size:13.5px}
+  .h5p-content pre{padding:14px;font-size:14px}
+  .h5p-content .h5p-image-hotspots .h5p-image-hotspot:not(.legacy-positioning){transform:translate(-50%,-50%) scale(.6)}
+}
+/* el código para insertar no necesita el script de ajuste */
+.h5p-embed-dialog :is(.h5p-expander,.h5p-expander-content){display:none!important}
