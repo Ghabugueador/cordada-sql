@@ -20,20 +20,27 @@ body{margin:0;min-height:100vh;display:flex;align-items:flex-start;justify-conte
 main{width:min(100%,1180px,max(720px,calc((100vh - 146px) * 16 / 9 + 34px)))}
 @media (max-width:760px),(max-height:480px){body{padding:0}main{width:100%}}
 #recurso iframe{display:block}
-.espera{margin:0;padding:28vh 24px;text-align:center}
+.espera{position:absolute;left:0;right:0;top:34vh;margin:0;padding:0 24px;text-align:center}
 </style>
 </head>
 <body>
 <main>
-<div id="recurso"><p class="espera">Cargando el recurso…</p></div>
-<noscript><p class="espera">Este recurso interactivo necesita JavaScript. Actívalo en tu navegador y recarga la página.</p></noscript>
+<p class="espera" id="espera">Cargando el recurso…</p>
+<div id="recurso"></div>
+<noscript><style>#espera{display:none}</style><p class="espera">Este recurso interactivo necesita JavaScript. Actívalo en tu navegador y recarga la página.</p></noscript>
 </main>
 <script src="player/main.bundle.js" charset="UTF-8"></script>
 <script>
 (function () {
   var url = 'https://ghabugueador.github.io/cordada-sql/';
   var caja = document.getElementById('recurso');
-  caja.innerHTML = '';
+  var espera = document.getElementById('espera');
+  // El mensaje de carga se quita cuando el contenido ya se ve
+  var revisa = setInterval(function () {
+    var marco = caja.querySelector('iframe');
+    var h5p = marco && marco.contentWindow && marco.contentWindow.H5P;
+    if (h5p && h5p.instances && h5p.instances.length) { clearInterval(revisa); espera.hidden = true; }
+  }, 150);
   new H5PStandalone.H5P(caja, {
     id: 'cordada-sql',
     h5pJsonPath: './recurso',
@@ -45,7 +52,8 @@ main{width:min(100%,1180px,max(720px,calc((100vh - 146px) * 16 / 9 + 34px)))}
     embedCode: '<iframe src="' + url + '" width=":w" height=":h" title="Cordada SQL" frameborder="0" allowfullscreen style="width:100%"></iframe>',
     xAPIObjectIRI: url
   }).then(function () { window.ready = 1; }).catch(function (e) {
-    caja.innerHTML = '<p class="espera">El recurso no pudo cargarse. Recarga la página o prueba con otro navegador.</p>';
+    clearInterval(revisa);
+    espera.textContent = 'El recurso no pudo cargarse. Recarga la página o prueba con otro navegador.';
     console.error(e);
   });
 })();
