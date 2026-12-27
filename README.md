@@ -26,7 +26,7 @@ Elegir y escribir el tipo de JOIN que responde a una pregunta sobre dos tablas, 
 
 ## Reutilizar
 
-El archivo original es [`cordada-sql.h5p`](cordada-sql.h5p). También se descarga con el botón **Reutilizar** del recurso. Se puede abrir y editar en Lumi, o importar en Moodle, WordPress o Drupal con el plugin de H5P. El tipo de contenido principal es Game Map.
+El archivo original es [`cordada-sql.h5p`](cordada-sql.h5p). También se descarga con el botón **Reutilizar** del recurso. Se puede abrir y editar en Lumi, o importar en Moodle, WordPress o Drupal con el plugin de H5P. La plataforma debe usar la versión 1.28 del núcleo de H5P o una posterior; con una anterior, la importación falla. El tipo de contenido principal es Game Map.
 
 ## Recursos externos
 
